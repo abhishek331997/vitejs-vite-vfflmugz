@@ -1509,7 +1509,7 @@ export default function App() {
       {/* --- CONFIRM DIALOG --- */}
       {confirmModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl max-w-sm w-full p-6 space-y-4">
+          <div className="bg-slate-900 border border-slate-880 rounded-2xl max-w-sm w-full p-6 space-y-4">
             <div className="flex gap-3 items-start">
               <div className="p-2 bg-amber-500/10 text-amber-400 rounded-xl">
                 <AlertTriangle className="w-6 h-6" />
@@ -1629,7 +1629,7 @@ export default function App() {
                   ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
                   : syncStatus === 'local'
                   ? 'bg-amber-500/10 text-amber-400 border-amber-500/20'
-                  : 'bg-slate-800 text-slate-400 border-slate-700'
+                  : 'bg-slate-880 text-slate-400 border-slate-700'
               }`}
             >
               <span
@@ -1848,7 +1848,7 @@ export default function App() {
                       )}
 
                       <div className="flex justify-between items-center border-t border-slate-900 pt-3">
-                        <span className="text-[10px] text-emerald-500 font-medium">
+                        <span className="text-indent text-xs text-emerald-500 font-medium">
                           In-Stock
                         </span>
                         <button
@@ -2454,7 +2454,7 @@ export default function App() {
                       <input
                         type="number"
                         placeholder="0"
-                        value={additionalDiscount}
+                        value={additionalDiscount || ''}
                         onChange={(e) =>
                           setAdditionalDiscount(parseInt(e.target.value) || 0)
                         }
